@@ -16,6 +16,6 @@ Template. Keep at top
 
 -->
 
-## v1.0.0-alpha.1
+## v1.0.0
 
 We have just released our icons collection! 🎉
