@@ -16,6 +16,18 @@ Template. Keep at top
 
 -->
 
+## v1.1.0
+
+### 🎉 New features
+
+- Add `star-half` icon variant
+
+### 🐞 Bug fixes
+
+- Storybook fixes
+  - Resolve error logged to console when icon is selected
+  - Correct import paths for icons containing numbers
+
 ## v1.0.0
 
 We have just released our icons collection! 🎉
