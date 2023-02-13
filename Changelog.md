@@ -15,18 +15,27 @@ Template. Keep at top
 ---
 
 -->
+## v1.2.0
+
+### 🎉 New features
+
+- Add `MinusSquareIcon` and `MinusSquareFillIcon`
+
+---
 
 ## v1.1.0
 
 ### 🎉 New features
 
-- Add `star-half` icon variant
+- Add `StarHalfIcon`
 
 ### 🐞 Bug fixes
 
 - Storybook fixes
   - Resolve error logged to console when icon is selected
   - Correct import paths for icons containing numbers
+
+----
 
 ## v1.0.0
 
