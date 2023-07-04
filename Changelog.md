@@ -15,6 +15,16 @@ Template. Keep at top
 ---
 
 -->
+
+## v1.3.0
+
+### 🎉 New features
+
+- Update `MinusSquareIcon` and `MinusSquareFillIcon`
+- Add `BellFillIcon`, `BellIcon`, `BoxFillIcon`, `BoxIcon`, `ChartFillIcon`, `ChartIcon`, `FullscreenCloseIcon`, `FullscreenOpenIcon`, `ReadMoreIcon`, `SpeakerFillIcon` and `SpeakerIcon`
+
+---
+
 ## v1.2.0
 
 ### 🎉 New features
