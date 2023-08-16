@@ -16,6 +16,15 @@ Template. Keep at top
 
 -->
 
+## v1.4.0
+
+### 🎉 New features
+
+- Add `SquareFillIcon`
+- Update `SquareTickFillIcon` so that the dimensions are consistent with its sibling icons
+
+---
+
 ## v1.3.0
 
 ### 🎉 New features
