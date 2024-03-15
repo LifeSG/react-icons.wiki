@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.5.0
+
+### 🎉 New features
+
+- Add `TabletIcon` and `TabletFillIcon`
+
+---
+
 ## v1.4.0
 
 ### 🎉 New features
