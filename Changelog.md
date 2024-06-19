@@ -16,19 +16,19 @@ Template. Keep at top
 
 -->
 
-## v1.5.0
-
-### 🎉 New features
-
-- Add `TabletIcon` and `TabletFillIcon`
-
----
-
 ## v1.6.0
 
 ### 🎉 New features
 
 - Add `EraserIcon`
+
+---
+
+## v1.5.0
+
+### 🎉 New features
+
+- Add `TabletIcon` and `TabletFillIcon`
 
 ---
 
