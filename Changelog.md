@@ -24,6 +24,14 @@ Template. Keep at top
 
 ---
 
+## v1.6.0
+
+### 🎉 New features
+
+- Add `EraserIcon`
+
+---
+
 ## v1.4.0
 
 ### 🎉 New features
