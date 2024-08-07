@@ -16,6 +16,17 @@ Template. Keep at top
 
 -->
 
+## v1.7.0
+
+> [!NOTE]
+> Storybook was upgraded to v8. Development now requires Node 18 minimum.
+
+### 🎉 New features
+
+- Add `FloorPlanIcon` and `FloorPlanFillIcon`
+
+---
+
 ## v1.6.0
 
 ### 🎉 New features
