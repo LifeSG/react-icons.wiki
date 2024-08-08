@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.8.0
+
+### 🎉 New features
+
+- Add `MultiChevronDownUpIcon` and `MultiChevronUpDownIcon`
+
+---
+
 ## v1.7.0
 
 > [!NOTE]
