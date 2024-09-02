@@ -16,6 +16,13 @@ Template. Keep at top
 
 -->
 
+## v1.9.0
+
+### 🎉 New features
+
+- Add `CalendarPencilFillIcon` and `CalendarPencilIcon`
+
+---
 ## v1.8.0
 
 ### 🎉 New features
