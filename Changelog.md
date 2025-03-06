@@ -16,6 +16,16 @@ Template. Keep at top
 
 -->
 
+## v1.10.0
+
+### 🎉 New features
+
+- Add `ThumbUpIcon` and `ThumbUpFillIcon`
+- Support React 19
+- Remove `styled-components` from peer dependencies
+
+---
+
 ## v1.9.0
 
 ### 🎉 New features
