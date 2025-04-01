@@ -16,6 +16,15 @@ Template. Keep at top
 
 -->
 
+## v1.11.0
+
+### 🎉 New features
+
+- Add `PersonOffIcon` and `PersonOffFillIcon`
+- Add `HouseIcon` and `HouseFillIcon`
+
+---
+
 ## v1.10.0
 
 ### 🎉 New features
