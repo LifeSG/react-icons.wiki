@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.12.0
+
+### 🎉 New features
+
+- Add `IdCardIcon` and `IdCardFillIcon`
+
+---
+
 ## v1.11.0
 
 ### 🎉 New features
