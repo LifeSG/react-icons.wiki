@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.13.0
+
+### 🎉 New features
+
+- Add `HomeOffice` and `HomeOfficeFill` icons
+
+---
+
 ## v1.12.0
 
 ### 🎉 New features
