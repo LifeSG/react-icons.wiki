@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.14.0
+
+### 🎉 New features
+
+- Add `Heart` and `HeartFill` icons
+
+---
+
 ## v1.13.0
 
 ### 🎉 New features
