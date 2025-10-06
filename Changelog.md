@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.15.0
+
+### 🎉 New features
+
+- Add `Merge` icon
+
+---
+
 ## v1.14.0
 
 ### 🎉 New features
