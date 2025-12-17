@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.16.0
+
+### 🎉 New features
+
+- Add `Briefcase` and `BriefcaseFill` icon
+
+---
+
 ## v1.15.0
 
 ### 🎉 New features
