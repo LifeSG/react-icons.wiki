@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.17.0
+
+### 🎉 New features
+
+- Add `Cheer` and `CheerFill` icon
+
+---
+
 ## v1.16.0
 
 ### 🎉 New features
