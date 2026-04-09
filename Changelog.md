@@ -16,6 +16,19 @@ Template. Keep at top
 
 -->
 
+## v1.18.0
+
+### 🎉 New features
+
+- Add `Lock` and `LockFill` icons
+- Add `ThumbDown` and `ThumbDownFill` icons
+
+### 🔧 Miscellaneous
+
+- Upgraded to Storybook 10 and Styled Components 6. Development now requires Node 22 minimum
+
+---
+
 ## v1.17.0
 
 ### 🎉 New features
