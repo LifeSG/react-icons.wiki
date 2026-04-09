@@ -20,8 +20,8 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- Add `Lock` and `LockFill` icons
-- Add `ThumbDown` and `ThumbDownFill` icons
+- Add `LockIcon` and `LockFillIcon`
+- Add `ThumbDownIcon` and `ThumbDownFillIcon`
 
 ### 🔧 Miscellaneous
 
