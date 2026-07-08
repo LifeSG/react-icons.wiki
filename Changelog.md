@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.19.0
+
+### 🎉 New features
+
+- Add new icons: `BoldIcon`, `BookFillIcon`, `BookIcon`, `ButtonIcon`, `CardsStackedFillIcon`, `CardsStackedIcon`, `ClearFormattingIcon`, `DollarRectangleFillIcon`, `DollarRectangleIcon`, `FillIcon`, `FlagFillIcon`, `FlagIcon`, `FolderFillIcon`, `FolderIcon`, `ImageFillIcon`, `ImageIcon`, `ListSquareFillIcon`, `ListSquareIcon`, `MedicalBoxFillIcon`, `MedicalBoxIcon`, `MultiChevronUpDownSquareFillIcon`, `MultiChevronUpDownSquareIcon`, `NoticeboardFillIcon`, `NoticeboardIcon`, `OrderedListIcon`, `RedoIcon`, `SparkleIcon`, `TableAddLeftColumnIcon`, `TableAddRightColumnIcon`, `TableAddRowAboveIcon`, `TableAddRowBelowIcon`, `TableRemoveColumnIcon`, `TableRemoveRowIcon`, `TableIcon`, `UndoIcon`, `UnlinkIcon`
+
+---
+
 ## v1.18.0
 
 ### 🎉 New features
