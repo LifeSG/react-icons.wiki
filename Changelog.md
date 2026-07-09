@@ -25,10 +25,10 @@ Template. Keep at top
 
 ---
 
+## v1.19.0
+
 > [!CAUTION]  
 > Upgrade to v1.20.0 to resolve a mismatched icon name
-
-## v1.19.0
 
 ### 🎉 New features
 
