@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.22.0
+
+### 🎉 New features
+
+- Add new icons: `MobileIcon`, `MobileFillIcon`, `TabletVerticalIcon`, `TabletVerticalFillIcon`, `DesktopIcon` and `DesktopFillIcon`
+
+---
+
 ## v1.21.0
 
 ### 🎉 New features
