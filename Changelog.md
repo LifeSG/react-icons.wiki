@@ -16,6 +16,23 @@ Template. Keep at top
 
 -->
 
+## v1.21.0
+
+### 🎉 New features
+
+- New `ClipboardClockIcon`, `PercentWavyCircleIcon`, `PercentWavyCircleFillIcon`, `SoccerBallIcon`, `Square2x2PlusIcon` and `Square2x2PlusFillIcon`
+
+### 🐞 Bug fixes
+
+- [Security] Validate file names only contain whitelisted characters
+
+### 🔧 Miscellaneous
+
+- Upgrade `rollup` from v2 to v4 and remove `jest` dependencies. There should no impact on consumers
+- [Security] Escape GitHub parameters before usage in workflow
+
+---
+
 ## v1.20.0
 
 ### 🎉 New features
