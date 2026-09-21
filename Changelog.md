@@ -20,7 +20,7 @@ Template. Keep at top
 
 ### 🎉 New features
 
-- New `ClipboardClockIcon`, `PercentWavyCircleIcon`, `PercentWavyCircleFillIcon`, `SoccerBallIcon`, `Square2x2PlusIcon` and `Square2x2PlusFillIcon`
+- Add new icons: `ClipboardClockIcon`, `PercentWavyCircleIcon`, `PercentWavyCircleFillIcon`, `SoccerBallIcon`, `Square2x2PlusIcon` and `Square2x2PlusFillIcon`
 
 ### 🐞 Bug fixes
 
