@@ -34,7 +34,7 @@ Template. Keep at top
 
 - Upgrade `rollup` from v2 to v4 and remove `jest` dependencies. There should no impact on consumers
 - [Security] Escape GitHub parameters before usage in workflow
-- [Security] Validate file names only contain whitelisted characters
+- [Security] Validate file names only contain whitelisted characters at build time
 
 ---
 
