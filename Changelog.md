@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.23.0
+
+### 🎉 New features
+
+- Add new icon: `ScanLinkIcon`
+
+---
+
 ## v1.22.0
 
 ### 🎉 New features
