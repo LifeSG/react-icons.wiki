@@ -18,6 +18,9 @@ Template. Keep at top
 
 ## v1.24.0
 
+> [!NOTE]
+> The pipeline has been upgraded to use Node 26 (LTS). You're recommended to use Node 26, npm 11 for development.
+
 ### 🎉 New features
 
 - Add new icon: `ClipboardIcon`
