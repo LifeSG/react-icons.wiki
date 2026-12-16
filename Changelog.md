@@ -16,6 +16,14 @@ Template. Keep at top
 
 -->
 
+## v1.24.0
+
+### 🎉 New features
+
+- Add new icon: `ClipboardIcon`
+
+---
+
 ## v1.23.0
 
 ### 🎉 New features
